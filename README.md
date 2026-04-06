@@ -1,4 +1,4 @@
-# 🛡️ cybersecurity-projects-portfolio
+# 🛡️ cybersecurity-projects-portfolio 
 
 This repository showcases the hands-on projects I completed while pursuing the **Google Cybersecurity Professional Certificate**.  
 Each project demonstrates my ability to apply **SOC Analyst / Cybersecurity Analyst skills** in real-world scenarios — including network defense, risk management, compliance, and incident response.  
